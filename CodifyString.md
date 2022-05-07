@@ -15,6 +15,7 @@ continue on the other end of the alphabet.
 * > For example, 'j' decoded with 5 rotations is 'e'; 'a' decoded with 1 rotation is 'z'; 'E' decoded with 7 rotations is 'X'.
 
 For example, the word “HELLO” encoded with 5 rotations is “MJQQT”. The word “BTWQI” decoded with 5 rotations is “WORLD”.
+
 INSTRUCTIONS
 Write this class. Encode the String "innoWake rules" with 9 rotations and decode the String “IUHUR" with 6 rotations.
 Return your written solution including the Java sourcecode.
